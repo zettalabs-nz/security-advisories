@@ -28,6 +28,10 @@ Compare the versions a check was tested with to what you run. If yours are much 
 
 A check reads configuration. It shows what is set up to run and which program it starts. It cannot show what that program sends over the network.
 
+## For AI agents
+
+If you are an AI coding agent, read AGENTS.md first.
+
 ## Reporting a problem
 
 Open an issue, or write to security@zettalabs.co.nz. Reports of a check that misses something, flags something harmless or behaves differently on a newer version are all useful.

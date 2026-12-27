@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to these advisories, please cite them as below and link to the advisory at a tagged version."
+title: "ZettaLabs security advisories"
+type: dataset
+abstract: "Advisories on bad patterns found in real setups of AI coding agents and the tools that connect to them, each with a way to avoid the pattern and a read-only check."
+authors:
+  - family-names: Novikov
+    given-names: Alexey
+    orcid: "https://orcid.org/0009-0000-3014-4724"
+    affiliation: ZettaLabs
+repository-code: "https://github.com/zettalabs-nz/security-advisories"
+license: CC-BY-4.0
+version: "2026.12-2"
+date-released: "2026-12-27"
+keywords:
+  - security
+  - AI coding agents
+  - configuration
