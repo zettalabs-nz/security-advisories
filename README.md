@@ -6,11 +6,6 @@ Advisories on bad patterns found in real setups, each with a way to avoid the pa
 
 You don't need to read the advisories. Give this repository to your coding agent and say: "Read AGENTS.md, then tell me which of these advisories apply to my project." It should propose changes and wait for your yes.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/ZL-2026-002-dark.png">
-  <img src="images/ZL-2026-002-light.png" width="720" alt="Your coding agent may be saving your passwords. A search for 7421 returns line 3 of env.sh, a database address with the made-up password kestrel-4417 highlighted.">
-</picture>
-
 **ZL-2026-002: your coding agent may be saving your passwords.** Ask it to search a project for a port number, and the matching line can include a database password. That line is then stored in the session transcript. In my tests, telling the agent never to print secrets wasn't always enough. What helps: keep secrets out of the project, block the files the agent never needs, and hide the values in the ones it does.
 
 **ZL-2026-001: a tool may be receiving all your prompts.** Some applications add themselves to every prompt you type, in every project, even when their purpose is much narrower. The check lists them for you.
