@@ -4,7 +4,7 @@
 |---|---|
 | Id | check-NNN |
 | Status | current or retired |
-| Tested with | tool and version, operating system |
+| Tested with | tool and version, operating system; also applied by a fresh agent on YYYY-MM-DD |
 | Last tested | YYYY-MM-DD |
 | Related advisory | ZL-YYYY-NNN |
 

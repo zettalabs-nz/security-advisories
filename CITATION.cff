@@ -10,8 +10,8 @@ authors:
     affiliation: ZettaLabs
 repository-code: "https://github.com/zettalabs-nz/security-advisories"
 license: CC-BY-4.0
-version: "2026.12-2"
-date-released: "2026-12-27"
+version: "2026.12-3"
+date-released: "2026-12-30"
 keywords:
   - security
   - AI coding agents
